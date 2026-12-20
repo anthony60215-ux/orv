@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>全知讀者視角｜角色介紹</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="script.js" defer></script>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>
+角色介紹
+</h1>
+
+<p class="eng">
+THE CHARACTERS
+</p>
+
+<p class="quote">
+「每個人，都是故事中的主角。」
+</p>
+
+
+</header>
+
+
+
+<nav>
+
+<a href="index.html">首頁</a>
+
+<a href="story.html">故事介紹</a>
+
+<a href="characters.html">角色介紹</a>
+
+<a href="world.html">世界觀</a>
+
+<a href="review.html">動畫化</a>
+
+<a href="gacha.html">背後星召喚</a>
+
+
+</nav>
+
+
+
+
+<main>
+
+
+<h2>
+主要角色
+</h2>
+
+
+
+<div class="character-area">
+
+
+
+<div class="character-card"
+onclick="showCharacter(
+'金獨子',
+'唯一讀完整部小說的人。擁有全知視角，利用自己知道的劇情改變世界。'
+)">
+
+
+<h3>
+金獨子
+</h3>
+
+
+<p>
+THE READER
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="character-card"
+onclick="showCharacter(
+'劉眾赫',
+'小說中的主角，經歷無數次回歸，擁有強大的戰鬥能力。'
+)">
+
+
+<h3>
+劉眾赫
+</h3>
+
+
+<p>
+THE REGRESSOR
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="character-card"
+onclick="showCharacter(
+'韓秀英',
+'聰明的小說家，擁有敏銳判斷力與創造故事的能力。'
+)">
+
+
+<h3>
+韓秀英
+</h3>
+
+
+<p>
+THE WRITER
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="highlight">
+
+
+<h2>
+角色資料
+</h2>
+
+
+<p id="character-info">
+
+點擊角色卡片查看資訊
+
+</p>
+
+
+</div>
+
+
+
+
+
+<h2>
+角色關係
+</h2>
+
+
+<div class="box">
+
+
+<p>
+
+金獨子：
+
+閱讀故事的人。
+
+
+<br><br>
+
+
+劉眾赫：
+
+原本故事中的主角。
+
+
+<br><br>
+
+
+韓秀英：
+
+創造與改變故事的人。
+
+
+</p>
+
+
+</div>
+
+
+
+</main>
+
+
+
+
+
+<footer>
+
+<p>
+THE CHARACTERS OF ORV
+</p>
+
+
+<p>
+星流正在注視每一個人。
+</p>
+
+
+</footer>
+
+
+
+
+<script>
+
+
+function showCharacter(name,text){
+
+
+document.getElementById(
+"character-info"
+).innerHTML =
+
+
+`
+
+<strong>
+${name}
+</strong>
+
+<br><br>
+
+${text}
+
+<br><br>
+
+■■ 星流評價 ■■
+
+<br>
+
+值得觀測的化身。
+
+`;
+
+}
+
+
+</script>
+
+<script src="music.js"></script>
+
+</body>
+
+
+</html>
